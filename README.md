@@ -2,6 +2,14 @@
 
 An AI-powered web application that will help businesses analyze and improve their online presence, website SEO, and Google Business Profile performance.
 
+## Project Overview
+
+The AI SEO Audit Dashboard is a web-based tool that reviews a business's website and Google Business Profile, then uses AI to highlight strengths, gaps, and next steps.
+
+It is built for small business owners, marketers, and teams who want clearer SEO insights without digging through complex tools or raw data.
+
+Many businesses struggle to see how their site and local listing perform, or what to fix first. This dashboard brings those checks into one place and turns the results into plain, actionable recommendations.
+
 ## Project Status
 
 Currently in the setup phase.
