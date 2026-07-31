@@ -38,3 +38,11 @@ Build a responsive AI-powered dashboard that helps businesses understand their w
 - Do not introduce unnecessary dependencies.
 - Explain important architectural decisions.
 - Follow existing coding conventions.
+
+## UI Guidelines
+
+- Use a clean and modern dashboard interface.
+- Make the application responsive on mobile, tablet, and desktop.
+- Use consistent spacing and typography.
+- Provide clear loading and error states.
+- Ensure keyboard accessibility.
