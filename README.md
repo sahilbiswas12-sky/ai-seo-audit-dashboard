@@ -22,3 +22,11 @@ Currently in the setup phase.
 - Provide actionable business recommendations
 - Integrate AI-assisted analysis
 - Create a responsive and accessible interface
+
+## Planned Features
+
+- Website SEO analysis
+- Google Business Profile audit
+- AI-generated recommendations
+- SEO performance score
+- Downloadable audit reports
