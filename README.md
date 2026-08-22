@@ -26,10 +26,10 @@ Currently in the setup phase.
 
 ## Goals
 
-- Build an easy-to-use SEO audit dashboard
-- Provide actionable business recommendations
-- Integrate AI-assisted analysis
-- Create a responsive and accessible interface
+- Build an easy-to-use SEO audit dashboard.
+- Provide actionable business recommendations.
+- Integrate AI-assisted analysis.
+- Create a responsive and accessible interface.
 
 ## Planned Features
 
